@@ -20,5 +20,7 @@ jobs:
           cache: 'npm'
 
       - run: npm ci
+      
+      - run: npm run check:tsc
 
       - run: npm run lint
