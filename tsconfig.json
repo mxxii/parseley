@@ -13,6 +13,7 @@
     "moduleResolution": "Bundler",
     "noEmit": true,
     "outDir": "./lib",
+    "rootDir": "./src",
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,

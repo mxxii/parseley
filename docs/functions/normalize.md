@@ -45,7 +45,7 @@ A selector AST object.
 <tr>
 <td>
 
-`options`
+`options?`
 
 </td>
 <td>

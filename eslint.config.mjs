@@ -17,6 +17,22 @@ export default defineConfig(
     jsx: false,
   }),
   {
+    rules: {
+      '@stylistic/list-style': ['error', {
+        'singleLine': { maxItems: 3 },
+        'multiLine': { minItems: 1 },
+        'overrides': {
+          'ArrayExpression': 'off',
+          'CallExpression': 'off',
+          'JSONArrayExpression': 'off',
+          'ExportNamedDeclaration': { 'singleLine': { maxItems: 12 } },
+          'ImportDeclaration': { 'singleLine': { maxItems: 12 } },
+          'ObjectExpression': { 'singleLine': { maxItems: 4 } },
+        },
+      }],
+    },
+  },
+  {
     ignores: [
       '.tsimp/**',
       '.vscode/**',
@@ -40,7 +56,6 @@ export default defineConfig(
       '@stylistic': stylistic,
     },
     rules: {
-      '@stylistic/array-bracket-spacing': 'off',
       '@stylistic/no-multiple-empty-lines': ['error', { 'max': 2 }],
       '@stylistic/quotes': ['error', 'single', { 'avoidEscape': true, 'allowTemplateLiterals': 'avoidEscape' }],
       '@stylistic/space-before-function-paren': ['error', 'always'],
@@ -79,7 +94,6 @@ export default defineConfig(
       'tsdoc': tsdocPlugin,
     },
     rules: {
-      '@stylistic/array-bracket-spacing': 'off',
       '@stylistic/brace-style': ['error', '1tbs', { 'allowSingleLine': true }],
       '@stylistic/indent': ['error', 2, {
         flatTernaryExpressions: true,
@@ -92,7 +106,6 @@ export default defineConfig(
       '@stylistic/multiline-ternary': 'off',
       '@stylistic/no-multi-spaces': 'off',
       '@stylistic/no-multiple-empty-lines': ['error', { 'max': 2 }],
-      // '@stylistic/object-curly-newline': ['error'],
       '@stylistic/quotes': ['error', 'single', { 'avoidEscape': true, 'allowTemplateLiterals': 'avoidEscape' }],
       '@stylistic/space-before-function-paren': ['error', 'always'],
       'no-var': 'error',
